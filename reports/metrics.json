@@ -1,0 +1,237 @@
+{
+  "campagnes": {
+    "ruwe_data": {
+      "did": {
+        "gemeten_bij_nul_effect_procent": 9.830264560054532,
+        "gemiddelde_fout_procentpunt": 10.345861840807782,
+        "scheefheid_procentpunt": 6.129825743899911,
+        "interval_bevat_waarheid": 0.75,
+        "interval_breedte_procentpunt": 30.614058557131745,
+        "goede_besluiten": 29,
+        "aantal": 48,
+        "resultaat_euro": 1267949.04
+      },
+      "did_seizoen": {
+        "gemeten_bij_nul_effect_procent": 9.259373639768453,
+        "gemiddelde_fout_procentpunt": 11.063814338695822,
+        "scheefheid_procentpunt": 5.081169772785036,
+        "interval_bevat_waarheid": 0.6666666666666666,
+        "interval_breedte_procentpunt": 30.310349679909578,
+        "goede_besluiten": 28,
+        "aantal": 48,
+        "resultaat_euro": 1130590.35
+      },
+      "ridge": {
+        "gemeten_bij_nul_effect_procent": 1.2753932543046071,
+        "gemiddelde_fout_procentpunt": 8.531192082904843,
+        "scheefheid_procentpunt": 1.8562874552345023,
+        "interval_bevat_waarheid": 0.75,
+        "interval_breedte_procentpunt": 24.834517217924965,
+        "goede_besluiten": 28,
+        "aantal": 48,
+        "resultaat_euro": 1107204.2
+      },
+      "voor_na": {
+        "gemeten_bij_nul_effect_procent": 11.507659011312093,
+        "gemiddelde_fout_procentpunt": 11.194186209131086,
+        "scheefheid_procentpunt": 7.213653357953738,
+        "interval_bevat_waarheid": 0.8333333333333334,
+        "interval_breedte_procentpunt": 37.93311042074605,
+        "goede_besluiten": 32,
+        "aantal": 48,
+        "resultaat_euro": 1313314.61
+      },
+      "vorig_jaar": {
+        "gemeten_bij_nul_effect_procent": 11.44988397046171,
+        "gemiddelde_fout_procentpunt": 11.902086668814837,
+        "scheefheid_procentpunt": 5.002500758916687,
+        "interval_bevat_waarheid": 0.8333333333333334,
+        "interval_breedte_procentpunt": 39.34674360598387,
+        "goede_besluiten": 29,
+        "aantal": 48,
+        "resultaat_euro": 923289.25
+      },
+      "platform": {
+        "gemeten_bij_nul_effect_procent": 9.217490572108131,
+        "gemiddelde_fout_procentpunt": 7.059985087538946,
+        "scheefheid_procentpunt": 7.059985087538946,
+        "goede_besluiten": 30,
+        "aantal": 48,
+        "resultaat_euro": 1238847.02
+      },
+      "perfecte_kennis": {
+        "goede_besluiten": 48,
+        "aantal": 48,
+        "resultaat_euro": 1510471.88
+      },
+      "alles_herhalen": {
+        "goede_besluiten": 29,
+        "aantal": 48,
+        "resultaat_euro": 1150973.62
+      }
+    },
+    "verdachte_dagen_eruit": {
+      "did": {
+        "gemeten_bij_nul_effect_procent": 10.802546204547388,
+        "gemiddelde_fout_procentpunt": 10.321925598056685,
+        "scheefheid_procentpunt": 7.471478409368733,
+        "interval_bevat_waarheid": 0.6666666666666666,
+        "interval_breedte_procentpunt": 26.76687391295756,
+        "goede_besluiten": 31,
+        "aantal": 48,
+        "resultaat_euro": 1293568.36
+      },
+      "did_seizoen": {
+        "gemeten_bij_nul_effect_procent": 9.535332385402247,
+        "gemiddelde_fout_procentpunt": 10.041423128662643,
+        "scheefheid_procentpunt": 5.1523007311281175,
+        "interval_bevat_waarheid": 0.75,
+        "interval_breedte_procentpunt": 27.541587874525135,
+        "goede_besluiten": 26,
+        "aantal": 48,
+        "resultaat_euro": 1197568.26
+      },
+      "ridge": {
+        "gemeten_bij_nul_effect_procent": 7.720019259936881,
+        "gemiddelde_fout_procentpunt": 6.580811186405583,
+        "scheefheid_procentpunt": 4.431420583744421,
+        "interval_bevat_waarheid": 0.6666666666666666,
+        "interval_breedte_procentpunt": 18.14347799815684,
+        "goede_besluiten": 32,
+        "aantal": 48,
+        "resultaat_euro": 1284568.92
+      },
+      "voor_na": {
+        "gemeten_bij_nul_effect_procent": 11.301993459232452,
+        "gemiddelde_fout_procentpunt": 10.780320201112154,
+        "scheefheid_procentpunt": 7.873288784734987,
+        "interval_bevat_waarheid": 0.7916666666666666,
+        "interval_breedte_procentpunt": 36.172393175310376,
+        "goede_besluiten": 33,
+        "aantal": 48,
+        "resultaat_euro": 1274636.09
+      },
+      "vorig_jaar": {
+        "gemeten_bij_nul_effect_procent": 11.878433592687845,
+        "gemiddelde_fout_procentpunt": 10.628826350436112,
+        "scheefheid_procentpunt": 5.242046840918637,
+        "interval_bevat_waarheid": 0.8125,
+        "interval_breedte_procentpunt": 37.58455152445266,
+        "goede_besluiten": 32,
+        "aantal": 48,
+        "resultaat_euro": 1251302.89
+      },
+      "platform": {
+        "gemeten_bij_nul_effect_procent": 9.217490572108131,
+        "gemiddelde_fout_procentpunt": 7.059985087538946,
+        "scheefheid_procentpunt": 7.059985087538946,
+        "goede_besluiten": 30,
+        "aantal": 48,
+        "resultaat_euro": 1238847.02
+      },
+      "perfecte_kennis": {
+        "goede_besluiten": 48,
+        "aantal": 48,
+        "resultaat_euro": 1510471.88
+      },
+      "alles_herhalen": {
+        "goede_besluiten": 29,
+        "aantal": 48,
+        "resultaat_euro": 1150973.62
+      }
+    },
+    "zonder_meetfouten": {
+      "did": {
+        "gemeten_bij_nul_effect_procent": 11.73042938023979,
+        "gemiddelde_fout_procentpunt": 10.238961118050915,
+        "scheefheid_procentpunt": 7.558358412855831,
+        "interval_bevat_waarheid": 0.6458333333333334,
+        "interval_breedte_procentpunt": 26.15664290008524,
+        "goede_besluiten": 31,
+        "aantal": 48,
+        "resultaat_euro": 1293568.36
+      },
+      "did_seizoen": {
+        "gemeten_bij_nul_effect_procent": 9.539864112413708,
+        "gemiddelde_fout_procentpunt": 9.754898123430811,
+        "scheefheid_procentpunt": 5.215532326362079,
+        "interval_bevat_waarheid": 0.7916666666666666,
+        "interval_breedte_procentpunt": 26.988441031259207,
+        "goede_besluiten": 27,
+        "aantal": 48,
+        "resultaat_euro": 1212984.95
+      },
+      "ridge": {
+        "gemeten_bij_nul_effect_procent": 6.652837965691629,
+        "gemiddelde_fout_procentpunt": 6.1445305148184115,
+        "scheefheid_procentpunt": 3.9952388197035797,
+        "interval_bevat_waarheid": 0.8125,
+        "interval_breedte_procentpunt": 18.35600191104581,
+        "goede_besluiten": 32,
+        "aantal": 48,
+        "resultaat_euro": 1347702.0799999998
+      },
+      "voor_na": {
+        "gemeten_bij_nul_effect_procent": 11.852385825467032,
+        "gemiddelde_fout_procentpunt": 10.544404917541733,
+        "scheefheid_procentpunt": 7.757309031605243,
+        "interval_bevat_waarheid": 0.7916666666666666,
+        "interval_breedte_procentpunt": 33.70699896435589,
+        "goede_besluiten": 34,
+        "aantal": 48,
+        "resultaat_euro": 1275216.79
+      },
+      "vorig_jaar": {
+        "gemeten_bij_nul_effect_procent": 11.273481455387605,
+        "gemiddelde_fout_procentpunt": 10.538051768833528,
+        "scheefheid_procentpunt": 5.477253058180832,
+        "interval_bevat_waarheid": 0.8125,
+        "interval_breedte_procentpunt": 34.83275922636002,
+        "goede_besluiten": 32,
+        "aantal": 48,
+        "resultaat_euro": 1234732.3900000001
+      },
+      "platform": {
+        "gemeten_bij_nul_effect_procent": 9.217490572108131,
+        "gemiddelde_fout_procentpunt": 7.059985087538946,
+        "scheefheid_procentpunt": 7.059985087538946,
+        "goede_besluiten": 30,
+        "aantal": 48,
+        "resultaat_euro": 1238847.02
+      },
+      "perfecte_kennis": {
+        "goede_besluiten": 48,
+        "aantal": 48,
+        "resultaat_euro": 1510471.88
+      },
+      "alles_herhalen": {
+        "goede_besluiten": 29,
+        "aantal": 48,
+        "resultaat_euro": 1150973.62
+      }
+    }
+  },
+  "meetfouten": {
+    "vaste_regel": {
+      "fouten_gevonden": 34,
+      "fouten_totaal": 174,
+      "meldingen": 265,
+      "meldingen_per_week": 5.082191780821917,
+      "terechte_meldingen": 0.24528301886792453
+    },
+    "robuust": {
+      "fouten_gevonden": 114,
+      "fouten_totaal": 174,
+      "meldingen": 271,
+      "meldingen_per_week": 5.197260273972603,
+      "terechte_meldingen": 0.948339483394834
+    },
+    "ml": {
+      "fouten_gevonden": 114,
+      "fouten_totaal": 174,
+      "meldingen": 278,
+      "meldingen_per_week": 5.331506849315068,
+      "terechte_meldingen": 0.9640287769784173
+    }
+  }
+}
